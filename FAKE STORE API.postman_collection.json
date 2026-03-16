@@ -1,0 +1,588 @@
+{
+  "info": {
+    "_postman_id": "c7af34e8-96a3-40af-baae-59a1e7f551f0",
+    "name": "FAKE STORE API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52379156",
+    "_collection_link": "https://go.postman.co/collection/52379156-c7af34e8-96a3-40af-baae-59a1e7f551f0?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Product",
+      "item": [
+        {
+          "name": "Get All Products Copy",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Validate that id is 1\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[0].id).to.eql(1);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[0].title).to.eql(\"Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that price returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[0].price).to.eql(109.95);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that description returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[0].description).to.eql(\"Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that image returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[0].image).to.eql(\"https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that category returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[0].category).to.eql(\"men's clothing\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that rating in rate returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[0].rating.rate).to.eql( 3.9);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that count in rate returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[0].rating.count).to.eql(120);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that id in 2 returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[1].id).to.eql(2);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that title returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[1].title).to.eql(\"Mens Casual Premium Slim Fit T-Shirts \");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that price returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[1].price).to.eql(22.3);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that description returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[1].description).to.eql(\"Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight & soft fabric for breathable and comfortable wearing. And Solid stitched shirts with round neck made for durability and a great fit for casual fashion wear and diehard baseball fans. The Henley style round neckline includes a three-button placket.\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that category returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[1].category).to.eql(\"men's clothing\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that image returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[1].image).to.eql(\"https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that rate inrating returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[1].rating.rate).to.eql(4.1);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that count inrating returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[1].rating.count).to.eql(259);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that id returns 3\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[2].id).to.eql(3);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that title returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[2].title).to.eql(\"Mens Cotton Jacket\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that price returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[2].price).to.eql(55.99);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that description returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[2].description).to.eql(\"great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that category returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[2].category).to.eql(\"men's clothing\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that image returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[2].image).to.eql(\"https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that rate in rating returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[2].rating.rate).to.eql(4.7);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that count in rating returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[2].rating.count).to.eql(500);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that id in 4 returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[3].id).to.eql(4);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that title returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[3].title).to.eql(\"Mens Casual Slim Fit\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that price returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[3].price).to.eql(15.99);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that description returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[3].description).to.eql(\"The color could be slightly different between on the screen and in practice. / Please note that body builds vary by person, therefore, detailed size information should be reviewed below on the product description.\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that category returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[3].category).to.eql(\"men's clothing\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that image returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[3].image).to.eql(\"https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that rate in rating returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[3].rating.rate).to.eql(2.1);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that count in rating returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[3].rating.count).to.eql( 430);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that id in 5 returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[4].id).to.eql(5);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that title returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[4].title).to.eql(\"John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that price returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[4].price).to.eql(695);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that description returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[4].description).to.eql(\"From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that category returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[4].category).to.eql(\"jewelery\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that image returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[4].image).to.eql(\"https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that rate in rating returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[4].rating.rate).to.eql(4.6);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that count in rating returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[4].rating.count).to.eql(400);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that id returns 6\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[5].id).to.eql(6);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that title returns \", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[5].title).to.eql(\"Solid Gold Petite Micropave \");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that price returns \", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[5].price).to.eql(168);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that description returns \", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[5].description).to.eql(\"Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States. Satisfaction Guaranteed. Return or exchange any order within 30 days.\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that category returns \", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[5].category).to.eql(\"jewelery\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that image returns \", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[5].image).to.eql(\"https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that rate in rating returns \", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[5].rating.rate).to.eql(3.9);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that count in rating returns \", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[5].rating.count).to.eql(70);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate for id in 7\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[6].id).to.eql(7);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"Validate that title returns\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "    pm.expect(jsonData[6].title).to.eql(\"White Gold Plated Princess\");\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://fakestoreapi.com/products",
+              "protocol": "https",
+              "host": [
+                "fakestoreapi",
+                "com"
+              ],
+              "path": [
+                "products"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Cart",
+      "item": [
+        {
+          "name": "Get All Cart",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"validate date in id 1\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "     pm.expect(jsonData[0].date).to.eql(\"2020-03-02T00:00:00.000Z\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"validate date in id 2\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "     pm.expect(jsonData[1].date).to.eql(\"2020-01-02T00:00:00.000Z\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"validate date in id 3\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "     pm.expect(jsonData[2].date).to.eql(\"2020-03-01T00:00:00.000Z\");\r",
+                  "});\r",
+                  "\r",
+                  "\r",
+                  "pm.test(\"validate date in id 4\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "     pm.expect(jsonData[3].date).to.eql(\"2020-01-01T00:00:00.000Z\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"validate date in id 5\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "     pm.expect(jsonData[4].date).to.eql(\"2020-03-01T00:00:00.000Z\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"validate date in id 6\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "     pm.expect(jsonData[5].date).to.eql(\"2020-03-01T00:00:00.000Z\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"validate date in id 7\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "     pm.expect(jsonData[6].date).to.eql(\"2020-03-01T00:00:00.000Z\");\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"validate product in id 1\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "     pm.expect(jsonData[0].products[0].productId).to.eql(1);\r",
+                  "});\r",
+                  "\r",
+                  "pm.test(\"validate product in id 2\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "     pm.expect(jsonData[1].products[0].productId).to.eql(2);\r",
+                  "});\r",
+                  "\r",
+                  "\r",
+                  "pm.test(\"validate product in id 3\", function () {\r",
+                  "    var jsonData = pm.response.json();\r",
+                  "     pm.expect(jsonData[2].products[0].productId).to.eql(3);\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://fakestoreapi.com/carts",
+              "protocol": "https",
+              "host": [
+                "fakestoreapi",
+                "com"
+              ],
+              "path": [
+                "carts"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Add A New Cart",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "exec": [
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Response time is less than 2000ms\", function () {\r",
+                  "    pm.expect(pm.response.responseTime).to.be.below(2000);\r",
+                  "});\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"id\": 0,\r\n  \"userId\": 0,\r\n  \"products\": [\r\n    {\r\n      \"id\": 0,\r\n      \"title\": \"{{fan}}\",\r\n      \"price\": 0.1,\r\n      \"description\": \"string\",\r\n      \"category\": \"string\",\r\n      \"image\": \"http://example.com\"\r\n    }\r\n  ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://fakestoreapi.com/carts",
+              "protocol": "https",
+              "host": [
+                "fakestoreapi",
+                "com"
+              ],
+              "path": [
+                "carts"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get A Single Cart",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Response time is less than 2000ms\", function () {\r",
+                  "    pm.expect(pm.response.responseTime).to.be.below(2000);\r",
+                  "});\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://fakestoreapi.com/carts/6",
+              "protocol": "https",
+              "host": [
+                "fakestoreapi",
+                "com"
+              ],
+              "path": [
+                "carts",
+                "6"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update A Cart",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Response time is less than 2000ms\", function () {\r",
+                  "    pm.expect(pm.response.responseTime).to.be.below(2000);\r",
+                  "});\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "https://fakestoreapi.com/carts/3",
+              "protocol": "https",
+              "host": [
+                "fakestoreapi",
+                "com"
+              ],
+              "path": [
+                "carts",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete A Cart",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Response time is less than 2000ms\", function () {\r",
+                  "    pm.expect(pm.response.responseTime).to.be.below(2000);\r",
+                  "});\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "https://fakestoreapi.com/carts/5",
+              "protocol": "https",
+              "host": [
+                "fakestoreapi",
+                "com"
+              ],
+              "path": [
+                "carts",
+                "5"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "id",
+      "value": ""
+    },
+    {
+      "key": "title",
+      "value": ""
+    },
+    {
+      "key": "price",
+      "value": ""
+    },
+    {
+      "key": "category",
+      "value": ""
+    }
+  ]
+}
